@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X  ",
+    "ZX ",
+    "  Y"
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:iron_ingot"
+    },
+    "Y": {
+      "item": "minecraft:leather"
+    },
+    "Z": {
+      "item": "spiralpowermod:spiral_power_chunk"
+    }
+  },
+  "result": {
+    "id": "spiralpowermod:yoko_rifle"
+  }
+}
