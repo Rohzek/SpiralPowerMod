@@ -1,0 +1,62 @@
+name: Build
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+      - name: Build
+        run: |
+          set -o pipefail
+          ./gradlew build --console=plain 2>&1 | tee /tmp/build.log
+      - name: Report build errors as annotations
+        if: failure()
+        run: |
+          grep -E 'error:|FAILED|What went wrong|Could not|Execution failed' -A 3 /tmp/build.log | head -n 120 | while IFS= read -r line; do
+            echo "::error::${line}"
+          done
+      - name: Upload jar
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: spiralpowermod-mc1.21.1
+          path: build/libs/*.jar
+          if-no-files-found: error
+
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+      - name: Dedicated server boot
+        run: |
+          mkdir -p run
+          echo "eula=true" > run/eula.txt
+          (sleep 240; echo stop) | timeout 420 ./gradlew runServer --console=plain 2>&1 | tee /tmp/server.log || true
+          grep -E 'Done \(|Spiral Power|spiralpowermod|ERROR|Exception' /tmp/server.log | head -40
+          grep -q 'Done (' /tmp/server.log
+      - name: Report server errors as annotations
+        if: failure()
+        run: |
+          grep -E 'ERROR|Exception|Caused by|Failed' /tmp/server.log | head -n 80 | while IFS= read -r line; do
+            echo "::error::${line}"
+          done
