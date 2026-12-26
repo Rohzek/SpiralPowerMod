@@ -25,9 +25,9 @@ public class ModBlocks
 			DeferredRegister.create(BuiltInRegistries.MENU, RefStrings.MODID);
 
 	public static final Supplier<Block> SPIRAL_POWER_BLOCK = BLOCKS.registerBlock("spiral_power_block",
-			SpiralPowerBlock::new, SpiralPowerBlock.properties());
+			SpiralPowerBlock::new, SpiralPowerBlock.createProperties());
 	public static final Supplier<Block> SPIRAL_FURNACE = BLOCKS.registerBlock("spiral_furnace",
-			SpiralFurnaceBlock::new, SpiralFurnaceBlock.properties());
+			SpiralFurnaceBlock::new, SpiralFurnaceBlock.createProperties());
 
 	public static final Supplier<BlockEntityType<SpiralFurnaceBlockEntity>> SPIRAL_FURNACE_BE =
 			BLOCK_ENTITY_TYPES.register("spiral_furnace",
