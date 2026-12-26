@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "spiralpowermod:core_drill"
+    },
+    "title": {
+      "translate": "advancements.spiralpowermod.core_drill.title"
+    },
+    "description": {
+      "translate": "advancements.spiralpowermod.core_drill.description"
+    },
+    "frame": "goal",
+    "background": "spiralpowermod:textures/block/spiral_power_block.png"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spiralpowermod:core_drill"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ]
+}
