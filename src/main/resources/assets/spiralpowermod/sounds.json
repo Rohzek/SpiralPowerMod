@@ -1,4 +1,22 @@
 {
-"rifle_fire_arrow": {"category": "master","sounds": [{"name": "rifle_fire_arrow","stream": false}]},
-"rifle_fire_normal": {"category": "master","sounds": [{"name": "rifle_fire_normal","stream": false}]}
+  "rifle_fire_arrow": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "spiralpowermod:rifle_fire_arrow",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.spiralpowermod.rifle_fire_arrow"
+  },
+  "rifle_fire_normal": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "spiralpowermod:rifle_fire_normal",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.spiralpowermod.rifle_fire_normal"
+  }
 }

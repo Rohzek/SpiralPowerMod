@@ -1,0 +1,55 @@
+{
+  "criteria": {
+    "has_core_drill": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spiralpowermod:core_drill"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_core_drill"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "spiralpowermod:box_of_empty",
+      "spiralpowermod:box_of_primers",
+      "spiralpowermod:box_of_shells_from_casings",
+      "spiralpowermod:box_of_shells_from_nuggets",
+      "spiralpowermod:box_of_tips",
+      "spiralpowermod:bullet_primer",
+      "spiralpowermod:digger_boots",
+      "spiralpowermod:digger_chest",
+      "spiralpowermod:digger_goggles",
+      "spiralpowermod:digger_legs",
+      "spiralpowermod:iron_ingot_from_nuggets",
+      "spiralpowermod:iron_nugget_from_spent_casing",
+      "spiralpowermod:kam_boots",
+      "spiralpowermod:kam_chest",
+      "spiralpowermod:kam_glasses",
+      "spiralpowermod:kam_katana",
+      "spiralpowermod:kam_legs",
+      "spiralpowermod:simon_boots",
+      "spiralpowermod:simon_chest",
+      "spiralpowermod:simon_glasses",
+      "spiralpowermod:simon_katana",
+      "spiralpowermod:simon_legs",
+      "spiralpowermod:spiral_drill",
+      "spiralpowermod:spiral_power_block",
+      "spiralpowermod:spiral_power_chunk",
+      "spiralpowermod:spiral_power_chunk_from_block",
+      "spiralpowermod:viral_cleaver",
+      "spiralpowermod:yoko_bullet",
+      "spiralpowermod:yoko_bullet_from_boxes",
+      "spiralpowermod:yoko_rifle"
+    ]
+  }
+}

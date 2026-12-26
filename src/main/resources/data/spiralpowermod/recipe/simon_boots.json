@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X X",
+    "Y Y",
+    "X X"
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:leather"
+    },
+    "Y": {
+      "item": "spiralpowermod:spiral_power_chunk"
+    }
+  },
+  "result": {
+    "id": "spiralpowermod:simon_boots"
+  }
+}

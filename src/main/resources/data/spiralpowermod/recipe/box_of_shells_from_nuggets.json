@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "XYX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "tag": "c:nuggets/iron"
+    },
+    "Y": {
+      "item": "spiralpowermod:core_drill"
+    }
+  },
+  "result": {
+    "id": "spiralpowermod:box_of_shells"
+  }
+}

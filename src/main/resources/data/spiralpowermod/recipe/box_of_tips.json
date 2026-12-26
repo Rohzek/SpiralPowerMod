@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "XYX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "tag": "c:nuggets/iron"
+    },
+    "Y": {
+      "item": "spiralpowermod:spiral_droplet"
+    }
+  },
+  "result": {
+    "id": "spiralpowermod:box_of_tips"
+  }
+}

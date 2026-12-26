@@ -1,23 +1,2 @@
-package com.Rohzek.creativetabs;
-
-import com.Rohzek.item.SPItems;
-
-import net.minecraft.creativetab.CreativeTabs;
-import net.minecraft.item.Item;
-
-// Only really needed one of these classes... Not sure why I used so many... Will probably reduce to one later.
-public class CreativeTabItem extends CreativeTabs 
-{
-
-	public CreativeTabItem(String name) 
-	{
-		super(name);
-	}
-
-	@Override
-	public Item getTabIconItem() 
-	{
-		return SPItems.coreDrill;
-	}
-
-}
+// Removed in the NeoForge 1.21.1 port (0.2.0). See README.md port notes.
+// This file is intentionally empty and can be deleted in a cleanup commit.
