@@ -47,7 +47,7 @@ public class SpiralFurnaceBlock extends BaseEntityBlock
 				.setValue(LIT, false));
 	}
 
-	public static BlockBehaviour.Properties properties()
+	public static BlockBehaviour.Properties createProperties()
 	{
 		return BlockBehaviour.Properties.of()
 				.mapColor(MapColor.STONE)
@@ -77,15 +77,6 @@ public class SpiralFurnaceBlock extends BaseEntityBlock
 				.setValue(HorizontalDirectionalBlock.FACING, context.getHorizontalDirection().getOpposite());
 	}
 
-	@Override
-	public void setPlacedBy(Level level, BlockPos pos, BlockState state, @Nullable LivingEntity placer, ItemStack stack)
-	{
-		if (stack.has(net.minecraft.core.component.DataComponents.CUSTOM_NAME)
-				&& level.getBlockEntity(pos) instanceof SpiralFurnaceBlockEntity furnace)
-		{
-			furnace.setCustomName(stack.getHoverName());
-		}
-	}
 
 	@Override
 	protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hit)
