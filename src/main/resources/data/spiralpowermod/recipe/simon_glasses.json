@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X X",
+    "ZYZ",
+    "X X"
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:red_stained_glass_pane"
+    },
+    "Y": {
+      "item": "spiralpowermod:spiral_power_chunk"
+    },
+    "Z": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "id": "spiralpowermod:simon_glasses"
+  }
+}
