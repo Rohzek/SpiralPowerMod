@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "spiralpowermod:block/spiral_power_block"
+    }
+  }
+}
