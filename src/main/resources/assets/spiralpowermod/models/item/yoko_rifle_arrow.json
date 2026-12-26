@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "spiralpowermod:item/yoko_rifle_arrow"
+  }
+}
