@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "spiralpowermod:spiral_droplet"
+    },
+    "title": {
+      "translate": "advancements.spiralpowermod.raw_spiral.title"
+    },
+    "description": {
+      "translate": "advancements.spiralpowermod.raw_spiral.description"
+    }
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spiralpowermod:spiral_droplet"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ],
+  "parent": "spiralpowermod:core_drill"
+}
