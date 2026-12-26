@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "spiralpowermod:bullet_tip"
+    },
+    {
+      "item": "spiralpowermod:bullet_primer"
+    },
+    {
+      "item": "spiralpowermod:spent_casing"
+    }
+  ],
+  "result": {
+    "id": "spiralpowermod:yoko_bullet",
+    "count": 16
+  }
+}
