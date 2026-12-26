@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "spiralpowermod:spiral_power_chunk"
+    },
+    "title": {
+      "translate": "advancements.spiralpowermod.spiral_chunk.title"
+    },
+    "description": {
+      "translate": "advancements.spiralpowermod.spiral_chunk.description"
+    }
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spiralpowermod:spiral_power_chunk"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ],
+  "parent": "spiralpowermod:raw_spiral"
+}
