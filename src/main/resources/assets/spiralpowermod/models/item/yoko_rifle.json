@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "spiralpowermod:item/yoko_rifle"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "spiralpowermod:mode": 1
+      },
+      "model": "spiralpowermod:item/yoko_rifle_bullet"
+    },
+    {
+      "predicate": {
+        "spiralpowermod:mode": 2
+      },
+      "model": "spiralpowermod:item/yoko_rifle_spiral"
+    },
+    {
+      "predicate": {
+        "spiralpowermod:mode": 3
+      },
+      "model": "spiralpowermod:item/yoko_rifle_arrow"
+    }
+  ]
+}
