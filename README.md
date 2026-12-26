@@ -117,7 +117,12 @@ excluded from the jar in `build.gradle`. A cleanup commit can remove them:
 git rm -r src/main/java/aurelienribon src/main/java/com/Rohzek
 git rm -r src/main/resources/assets/spiralpowermod/textures/items \
           src/main/resources/assets/spiralpowermod/textures/blocks \
-          src/main/resources/assets/spiralpowermod/textures/models \
+          src/main/resources/assets/spiralpowermod/textures/models/armor/Kamina1.png \
+          src/main/resources/assets/spiralpowermod/textures/models/armor/Kamina2.png \
+          src/main/resources/assets/spiralpowermod/textures/models/armor/Simon1.png \
+          src/main/resources/assets/spiralpowermod/textures/models/armor/Simon2.png \
+          src/main/resources/assets/spiralpowermod/textures/models/armor/Digger1.png \
+          src/main/resources/assets/spiralpowermod/textures/models/armor/Digger2.png \
           src/main/resources/assets/spiralpowermod/textures/gui/container/furnace.png \
           src/main/resources/assets/spiralpowermod/textures/gui/container/smelter.png \
           src/main/resources/assets/spiralpowermod/textures/entity/bulletProjectile.png \
