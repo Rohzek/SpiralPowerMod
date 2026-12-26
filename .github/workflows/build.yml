@@ -51,7 +51,8 @@ jobs:
         run: |
           mkdir -p run
           echo "eula=true" > run/eula.txt
-          (sleep 240; echo stop) | timeout 420 chmod +x gradlew && ./gradlew runServer --console=plain 2>&1 | tee /tmp/server.log || true
+          chmod +x gradlew
+          (sleep 240; echo stop) | timeout 420 ./gradlew runServer --console=plain 2>&1 | tee /tmp/server.log || true
           grep -E 'Done \(|Spiral Power|spiralpowermod|ERROR|Exception' /tmp/server.log | head -40
           grep -q 'Done (' /tmp/server.log
       - name: Report server errors as annotations
