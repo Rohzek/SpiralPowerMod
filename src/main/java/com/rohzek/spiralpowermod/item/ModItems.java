@@ -47,9 +47,9 @@ public class ModItems
 	// Repair ingredients are new (the original materials had none):
 	// spiral gear repairs with Raw Spiral Power. Flagged in the PR.
 	public static final Tier SPIRAL_TIER = new SpiralTier(3000, 10.0F, 4.5F, 10,
-			INCORRECT_FOR_SPIRAL_TOOL, () -> Ingredient.of(SPIRAL_DROPLET.get()));
+			INCORRECT_FOR_SPIRAL_TOOL, () -> Ingredient.of(ModItems.SPIRAL_DROPLET.get()));
 	public static final Tier SPIRAL_DRILL_TIER = new SpiralTier(5004, 10.0F, 4.5F, 10,
-			INCORRECT_FOR_SPIRAL_TOOL, () -> Ingredient.of(SPIRAL_DROPLET.get()));
+			INCORRECT_FOR_SPIRAL_TOOL, () -> Ingredient.of(ModItems.SPIRAL_DROPLET.get()));
 
 	// Items
 	public static final Supplier<Item> CORE_DRILL = ITEMS.registerItem("core_drill", CoreDrillItem::new);
@@ -116,8 +116,8 @@ public class ModItems
 			ArmorItem.Type.BOOTS, ModArmorMaterials.SPIRAL_DURABILITY_FACTOR);
 
 	// Block items
-	public static final Supplier<Item> SPIRAL_POWER_BLOCK = ITEMS.registerSimpleBlockItem("spiral_power_block", ModBlocks.SPIRAL_POWER_BLOCK);
-	public static final Supplier<Item> SPIRAL_FURNACE = ITEMS.registerSimpleBlockItem("spiral_furnace", ModBlocks.SPIRAL_FURNACE);
+	public static final Supplier<? extends Item> SPIRAL_POWER_BLOCK = ITEMS.registerSimpleBlockItem("spiral_power_block", ModBlocks.SPIRAL_POWER_BLOCK);
+	public static final Supplier<? extends Item> SPIRAL_FURNACE = ITEMS.registerSimpleBlockItem("spiral_furnace", ModBlocks.SPIRAL_FURNACE);
 
 	private static Supplier<Item> armor(String name, net.minecraft.core.Holder<net.minecraft.world.item.ArmorMaterial> material,
 			ArmorItem.Type type, int durabilityFactor)
