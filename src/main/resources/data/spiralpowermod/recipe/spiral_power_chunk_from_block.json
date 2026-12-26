@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "spiralpowermod:spiral_power_block"
+  },
+  "result": {
+    "id": "spiralpowermod:spiral_power_chunk",
+    "count": 9
+  },
+  "experience": 0.8,
+  "cookingtime": 200
+}
