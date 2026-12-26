@@ -72,7 +72,12 @@ tasks.named('processResources') {
     // snake_case assets; none of these old paths are referenced anymore.
     exclude 'assets/spiralpowermod/textures/items/**'
     exclude 'assets/spiralpowermod/textures/blocks/**'
-    exclude 'assets/spiralpowermod/textures/models/**'
+    exclude 'assets/spiralpowermod/textures/models/armor/Kamina1.png'
+    exclude 'assets/spiralpowermod/textures/models/armor/Kamina2.png'
+    exclude 'assets/spiralpowermod/textures/models/armor/Simon1.png'
+    exclude 'assets/spiralpowermod/textures/models/armor/Simon2.png'
+    exclude 'assets/spiralpowermod/textures/models/armor/Digger1.png'
+    exclude 'assets/spiralpowermod/textures/models/armor/Digger2.png'
     exclude 'assets/spiralpowermod/textures/entity/bulletProjectile.png'
     exclude 'assets/spiralpowermod/textures/gui/container/furnace.png'
     exclude 'assets/spiralpowermod/textures/gui/container/smelter.png'
