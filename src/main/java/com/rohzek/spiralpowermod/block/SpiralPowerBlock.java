@@ -21,7 +21,7 @@ public class SpiralPowerBlock extends Block
 		super(properties);
 	}
 
-	public static BlockBehaviour.Properties properties()
+	public static BlockBehaviour.Properties createProperties()
 	{
 		return BlockBehaviour.Properties.of()
 				.mapColor(MapColor.COLOR_GREEN)
